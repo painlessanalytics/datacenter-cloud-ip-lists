@@ -25,7 +25,9 @@ For example `2.0` will be used rather than `2.0.0`. Otherwise Semantic Versionin
 
 ## [Unreleased]
 
-TBD
+Added datacenter ASNs missing from the X4BNet list.
+
+- Added Edgecast (AS15133), Namecheap (AS22612), Contabo US (AS40021), G-Core (AS199524) and QuadraNet (AS62639, AS62878, AS7185) to `data/asn/ASN-add.txt` (`ASN.txt` itself is overwritten daily from X4BNet, so additions go in `ASN-add.txt`)
 
 ## [1.3.5] - 2026-08-30
 
