@@ -11157,7 +11157,7 @@ asn,handle,"description,country-code"
 11980,BDO-USA-LLP,"BDO USA,US"
 11981,AS-REUBENONLINE,"Yolo Risk Management LLC,US"
 11982,SHWISP,"Sandhills Wireless LLC,US"
-11983,TIKTOK-USDS,"Tiktok U.S. Data Security Inc.,US"
+11983,TIKTOK-USDS,"TikTok USDS Joint Venture LLC,US"
 11984,NETWALK,"NetWalk,US"
 11985,ASN-SSA,"Social Security Administration,US"
 11986,ORIGIN-NETWORKS,"HUNTER COMMUNICATIONS,US"
@@ -17268,7 +17268,7 @@ asn,handle,"description,country-code"
 18968,QUADRANT,"Quadrant Newmedia Corp.,CA"
 18969,KLC-AS-1,"Knowledge Learning Corporation,US"
 18970,XNPD,"The NPD Group Inc.,US"
-18971,BCUS,"BARCLAYS FINANCIAL CORP.,US"
+18971,BCUS,"Barclays Capital Inc.,US"
 18972,PROMENET,"PROMENET INC.,US"
 18973,TAG-ONLINE,"TAG Online Inc.,US"
 18974,TRULIANT-1,"Truliant Federal Credit Union,US"
@@ -45952,7 +45952,7 @@ asn,handle,"description,country-code"
 51689,OMNIASIG-AS,"Omniasig Vienna Insurance Group S.A.,RO"
 51690,APPLIEDTECH-AS,"Applied Technologies Ltd.,RU"
 51691,FSOL-AS,"F-Solutions Oy,FI"
-51692,HYBERHOST,"Steven Smith trading as HyberHost,GB"
+51692,HOSTMYNET,"Steven Smith trading as HyberHost,GB"
 51693,FIREBIRD-AS-51693,"Supercom LLC,AM"
 51694,VEGA-UA-AS,"Vega Incom LLC,UA"
 51695,NETAS-AS,"NETAS TELEKOMUNIKASYON A.S.,TR"
@@ -48274,7 +48274,7 @@ asn,handle,"description,country-code"
 54252,SP-NYJ,"Sprious LLC,US"
 54253,ORCL-CHICAGO-PP,"Oracle Corporation,US"
 54254,SCOTIALOGIC,"AG Research,CA"
-54255,BS,"Bitstine LLC,US"
+54255,BITSTINE-COMMUNICATIONS,"Bitstine LLC,US"
 54256,VELOCITY-COMMUNICATIONS,"Velocity Communications Inc.,US"
 54257,VSC-AS-VERMONT-STATE-COLLEGES,"Vermont State Colleges,US"
 54258,CORPORATE,"BMC Group Inc.,US"
@@ -101949,7 +101949,7 @@ asn,handle,"description,country-code"
 218802,NORTHSHIELD,"Northshield LLC,US"
 218803,TECHLEXITY-NET,"Techlexity Myroslav Koval,PL"
 218804,MAHMOOD-ALTHAWADI,"Mahmood Althawadi,BH"
-218805,STACKLAYER-NET,"Stacklayer Communications Limited,GB"
+218805,VANTAL-NET,"Stacklayer Communications Limited,GB"
 218806,PULSARHOST-AS,"Raiymbek Dosmailov,KZ"
 218807,PIXEL-NETWORKS,"Pixel Networks Group Limited,GB"
 218808,AS-CLOUDFIVE,"CLOUD FIVE SAS,FR"
@@ -107841,7 +107841,7 @@ asn,handle,"description,country-code"
 268142,MAXXTELECOM,"MAXXTELECOM LTDA,BR"
 268143,MOC-INTERNET,"Idelink Internet LTDA,BR"
 268144,IMPLANTAR-TELECOM-SOCIEDADE,"IMPLANTAR TELECOM SOCIEDADE LIMITADA,BR"
-268145,IPV7-SERVICOS-TELECOMUNICACOES,"IPV7 SERVICOS DE TELECOMUNICACOES BRASIL LTDA,BR"
+268145,IPV7-SERVICOS-TELECOMUNICACOES,"A22 - TELECOM & PARTICIPACAO LTDA,BR"
 268146,PKNET-SERVICOS-TELECOMUNICACOES,"PKNET SERVICOS DE TELECOMUNICACOES LTDA,BR"
 268147,J-SAFRA-TELECOMUNICACOES,"J. Safra Telecomunicações Ltda,BR"
 268148,ACCESSLINK-TELECOM,"AccessLink Telecom,BR"
@@ -114595,7 +114595,7 @@ asn,handle,"description,country-code"
 275847,INSTITUTO-PESOS-MEDIDAS,"INSTITUTO DE PESOS E MEDIDAS DO ESTADO DE RORAIMA,BR"
 275848,LINK-MASTER-TELECOMUNICACOES,"Link Master Telecomunicacoes LTDA,BR"
 275849,ALCIDES-ROCHA-SANTOS,"ALCIDES ROCHA DOS SANTOS FILHO LTDA,BR"
-275850,CARVALHO-ALMEIDA-TECNOLOGIA,"Carvalho & Almeida Tecnologia LTDA,BR"
+275850,CARVALHO-ALMEIDA-TECNOLOGIA,"G10 Telecom Ltda,BR"
 275851,CYBERNETFIBRA-TELECOM,"Cybernetfibra telecom,BR"
 275852,MIX-TELECOM,"MIX TELECOM LTDA,BR"
 275853,EDUMAR-TELECOMUNICACOES,"Edumar Telecomunicações LTDA,BR"
@@ -125186,7 +125186,7 @@ asn,handle,"description,country-code"
 401856,METAMERG-NET,"Metamerg Network LLC,US"
 401857,BRIGHT-MIND-NETWORK,"BrightMind Solutions LLC,US"
 401858,ATTITUDEONLINE,"Attitude Online,US"
-401859,D3VUR,"D3VUR LLC,US"
+401859,SDNBROS,"D3VUR LLC,US"
 401860,FIBERWISE001,"FiberWise Inc.,US"
 401861,CADUCEUS-NETWORK,"Caduceus Networks LLC,US"
 401862,CWTEL,"Chazy and Westport Communications,US"
@@ -126332,7 +126332,7 @@ asn,handle,"description,country-code"
 403002,DOUS-EDGE-01,"Duos Edge AI Inc.,US"
 403003,FIBERNET-COMMUNICATIONS-16,"FiberNet Communications LLC,US"
 403004,JP-US-IPLC,"AirRabbit Network LLC,US"
-403005,BLATANTHOST,"Blatant Technologies LLC,SC"
+403005,BLATANTHOST,"Blatant Technologies LLC,US"
 403006,ADVANCED-DATUM,"Advanced Datum,US"
 403007,ASLIN-770,"hostivm LLC,US"
 403008,NETQUOR-TECH,"Netquor Technologies,US"
@@ -126679,3 +126679,8 @@ asn,handle,"description,country-code"
 403350,LATTICE,"Lattice L.L.C.,US"
 403351,LAKEAVE,"Lake Ave Labs,US"
 403352,HALVERNET,"Halvernet LLC,US"
+403353,BLAXEL-ASN,"Baseten Labs Inc.,US"
+403354,AVRMC-AS,"Arkansas Valley Regional Medical Center,US"
+403355,STUDENTNEST,"studentnest foundation,US"
+403356,ORTHO-ASN-01,"ORTHOINDY,US"
+403357,CITY-OF-LA-PORTE,"City of La Porte,US"
