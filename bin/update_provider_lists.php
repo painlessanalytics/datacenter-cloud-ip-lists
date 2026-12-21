@@ -112,6 +112,9 @@ foreach( $downloadLists as $providerName => $fileContents ) {
     case 'icloud':
       $dataToSave = parseICloudIPRanges($fileContents);
       break;
+    case 'anthropic':
+      $dataToSave = parseAnthropicIPRanges($fileContents);
+      break;
     default:
       break;
   }
@@ -454,6 +457,44 @@ function parseGithubIPRanges($jsonContents) {
     }
   }
   // Convert the keys to numeric indexes for efficiency
+  $dataToSave['ipv4'] = array_values($dataToSave['ipv4']);
+  $dataToSave['ipv6'] = array_values($dataToSave['ipv6']);
+  return sortAndCombineData($dataToSave);
+}
+
+// Parse Anthropic (Claude) IP ranges from the markdown version of their published IP addresses page.
+// Collects the CIDRs found in the code blocks under the "Outbound IP addresses" and "Inbound IP addresses" headings.
+// The "Phased-out IP addresses" section (and any other section) is ignored.
+function parseAnthropicIPRanges($markdownContents) {
+  $dataToSave = [];
+  $dataToSave['combined'] = [];
+  $dataToSave['ipv4'] = [];
+  $dataToSave['ipv6'] = [];
+
+  $include = false;
+  $inCodeBlock = false;
+  foreach( explode("\n", $markdownContents) as $line ) {
+    $line = trim($line);
+    if( strpos($line, '```') === 0 ) {
+      $inCodeBlock = !$inCodeBlock;
+      continue;
+    }
+    if( $inCodeBlock ) {
+      if( !$include || $line === '' ) {
+        continue;
+      }
+      $parts = explode('/', $line);
+      if( filter_var($parts[0], FILTER_VALIDATE_IP, FILTER_FLAG_IPV4) ) {
+        $dataToSave['ipv4'][$line] = $line;
+      } elseif( filter_var($parts[0], FILTER_VALIDATE_IP, FILTER_FLAG_IPV6) ) {
+        $dataToSave['ipv6'][$line] = $line;
+      }
+    } elseif( preg_match('/^##\s+(Outbound|Inbound)\s+IP addresses/i', $line) ) {
+      $include = true;
+    } elseif( preg_match('/^##\s+/', $line) ) {
+      $include = false;
+    }
+  }
   $dataToSave['ipv4'] = array_values($dataToSave['ipv4']);
   $dataToSave['ipv6'] = array_values($dataToSave['ipv6']);
   return sortAndCombineData($dataToSave);

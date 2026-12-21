@@ -22,7 +22,8 @@
     "oracle-cloud": "https://docs.oracle.com/iaas/tools/public_ip_ranges.json",
     "linode": "https://geoip.linode.com/",
     "github": "https://api.github.com/meta",
-    "icloud": "https://mask-api.icloud.com/egress-ip-ranges.csv"
+    "icloud": "https://mask-api.icloud.com/egress-ip-ranges.csv",
+  "anthropic": "https://platform.claude.com/docs/en/api/ip-addresses.md"
   },
   "post_download_list": {
     "azure": "",

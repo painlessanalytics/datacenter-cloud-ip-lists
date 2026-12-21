@@ -29,6 +29,12 @@ Added datacenter ASNs missing from the X4BNet list.
 
 - Added Edgecast (AS15133), Namecheap (AS22612), Contabo US (AS40021), G-Core (AS199524) and QuadraNet (AS62639, AS62878, AS7185) to `data/asn/ASN-add.txt` (`ASN.txt` itself is overwritten daily from X4BNet, so additions go in `ASN-add.txt`)
 
+Added Anthropic (Claude) published IP ranges as a source provider list.
+
+- Added `anthropic` to `data/sources/sources.json`, downloaded from the markdown version of `https://platform.claude.com/docs/en/api/ip-addresses` (some of these ranges are announced by AWS, so the ASN lists do not cover them)
+- Added `parseAnthropicIPRanges()` to `bin/update_provider_lists.php`; it reads the outbound and inbound code blocks and ignores the phased-out addresses section
+- Added `lists/source/anthropic*.txt` and `lists/source/aggregated/anthropic*.txt` (160.79.104.0/21, 153.61.208.0/20, 153.61.224.0/22, 2607:6bc0::/48)
+
 ## [1.3.5] - 2026-08-30
 
 Serialized the workflows that commit to main so concurrent runs no longer collide.
