@@ -7977,7 +7977,7 @@ asn,handle,"description,country-code"
 8529,OMANTEL-AS,"Zain Omantel International FZ-LLC,AE"
 8532,TWELVE99,"Arelion Sweden AB,SE"
 8534,INFOSKY-AS,"Informatika a.d.,RS"
-8535,AGORA,"Agora TC Sp.z.o.o.,PL"
+8535,AGORA,"Agora SA,PL"
 8536,ASN-QWERTYNET,"QwertyNet Kft,HU"
 8538,ILINK-AS,"iLink ltd,LV"
 8540,AMANET-AS,"AMA netwoRX GmbH,AT"
@@ -12980,7 +12980,7 @@ asn,handle,"description,country-code"
 14187,SENCINET-LATAM-COLOMBIA,"SENCINET LATAM COLOMBIA S.A.,CO"
 14188,ASHLANDFIBERNETWORK,"Ashland Fiber Network,US"
 14189,WITT-KIEFFER,"Witt-Kieffer,US"
-14190,14190,"Best Buy Canada Ltd.,CA"
+14190,BBC-19-14190,"Best Buy Co. Inc.,US"
 14191,HT-WATERBURY-INC-01,"H&T Waterbury INC,US"
 14192,CARTHA-ASN,"Carthage College,US"
 14193,KONGETECH,"KONGE TECH CORP,US"
@@ -18656,7 +18656,7 @@ asn,handle,"description,country-code"
 20382,OANET,"OA.NET,US"
 20383,EXCHANGEBANK-AS,"Exchange Bank,US"
 20384,NWLRBD,"NewellRubbermaid Inc.,US"
-20385,ACCESSLINE-COM-1000,"AccessLine Communications Corp.,US"
+20385,ACCESSLINE-COM-1000,"Intermedia.net Inc.,US"
 20386,MOVE-VAN,"Move Sales Inc.,US"
 20387,SHAKECLOUD,"Shake Cloud Inc,US"
 20388,ETI-FLL1,"Ewart Technologies Inc.,US"
@@ -25245,7 +25245,7 @@ asn,handle,"description,country-code"
 27827,LARRAURI-GUALBERTO-JOSE,"LARRAURI GUALBERTO JOSE,AR"
 27828,UNIVERSIDAD-MAYOR-SAN-ANDRES,"UNIVERSIDAD MAYOR DE SAN ANDRES,BO"
 27830,PAN-AMERICAN-ENERGY,"PAN AMERICAN ENERGY SL SUCURSAL ARGENTINA,AR"
-27831,COLOMBIA-MOVIL,"Colombia Móvil,CO"
+27831,COLOMBIA-MOVIL,"UNE EPM TELECOMUNICACIONES S.A.,CO"
 27832,GOLDEN-PALACE,"Golden Palace,PA"
 27833,BVNET,"BVNET S.A.,AR"
 27834,INFOMED,"Infomed,CU"
@@ -28828,7 +28828,7 @@ asn,handle,"description,country-code"
 32219,SHS-AS-1,"Sparrow Health System,US"
 32220,ASN-BELD,"Braintree Electric Light Dept.,US"
 32221,BARONSERVICES,"Baron Services,US"
-32222,ACCESSLINE-COM-2000,"AccessLine Communications Corp.,US"
+32222,ACCESSLINE-COM-2000,"Intermedia.net Inc.,US"
 32223,EVBNET,"Eventbrite Inc.,US"
 32224,EMPIRE,"Empire Southwest,US"
 32225,MCGRAW-BCM,"BCM One Inc.,US"
@@ -35458,7 +35458,7 @@ asn,handle,"description,country-code"
 39900,GOODTEC,"SIA GOOD,LV"
 39901,APELSIN-AS,"Apelsin LLC,RU"
 39902,IX-MESHROOM-AS,"Viacheslav Adamanov,UA"
-39903,RMGC-SA,"Internet Resources Management SRL,RO"
+39903,IRM-AS,"Internet Resources Management SRL,RO"
 39904,MERIT-AS,"MERIT GROUP a.s,CZ"
 39905,ACTITO,"ACTITO S.A.,BE"
 39906,COPROSYS,"CoProSys a.s.,CZ"
@@ -36604,7 +36604,7 @@ asn,handle,"description,country-code"
 41078,ANTAGUS-AS,"Vautron Rechenzentrum AG,DE"
 41079,CF-GDA,"Cyber Folks S.A.,PL"
 41081,WN-AS,"Gorbunov Alexander Anatolyevich,UA"
-41082,URALTRANSCOM-AS,"Company Uraltranskom Ltd.,RU"
+41082,URALTRANSCOM-AS,"UFO TECHNOLOGIES LIMITED,GB"
 41084,SMILA,"DIAVA ISP LLC,UA"
 41085,E-PORT-AS,"QIWI JSC,RU"
 41086,N-ERGIE-IT-NBG-AS,"N-ERGIE Aktiengesellschaft,DE"
@@ -37561,7 +37561,7 @@ asn,handle,"description,country-code"
 42238,BOSPOR-AS,"Bospor-Telecom LLC,RU"
 42239,FARLINE-AS,"Cypher Ltd,RU"
 42240,VARITI-INT-AS,"Variti+ LLC,RU"
-42241,SODEFESA,"Safety Capital S.L,ES"
+42241,SAFETY-CAPITAL,"Safety Capital S.L,ES"
 42243,LEADCOM,"Leadcom Integrated Solutions (LIS) Ltd.,IL"
 42244,ESERVER,"eServer s.r.o.,SK"
 42245,ITECH-AS,"PJSC Vimpelcom,RU"
@@ -38599,7 +38599,7 @@ asn,handle,"description,country-code"
 43507,RETE-AS,"RETE internet s.r.o.,CZ"
 43509,BANK-VERLAG-GMBH,"Netcetera Software Services GmbH,DE"
 43510,MEHVARMACHINE-AS,"Mehvar Machine,IR"
-43511,EMARSYS-AS,"EMARSYS eMarketing Systems GmbH,AT"
+43511,EMARSYS-AS,"SAP Oesterreich GmbH,AT"
 43512,MERCOR-AS,"Mercor S.A.,PL"
 43513,NANO-AS,"Sia Nano IT,LV"
 43514,ZIM-INTEGRATED-SHIPING-SERVICES-COMPANY,"Zim Integrated Shipping Services LTD,IL"
@@ -39751,7 +39751,7 @@ asn,handle,"description,country-code"
 44843,MALOCO-AS,"MSS LLC.,RU"
 44844,UNITLINE-VLG-NET,"OOO MediaSeti,RU"
 44845,CIT,"Company Internet Technologies LLC,RU"
-44846,CEVA-DSP,"CEVA D.S.P. Ltd.,IL"
+44846,CEVA-DSP,"CEVA TECHNOLOGIES LTD,IL"
 44847,NOVATEK-NTC-AS,"Russian company LLC,RU"
 44848,E2CORP-AS,"E2 OAO,RU"
 44849,SDN-SETI-AS,"S.D.N. Seti Ltd.,RU"
@@ -41351,7 +41351,7 @@ asn,handle,"description,country-code"
 46654,OC-INTERNET,"O'Charleys Inc.,US"
 46655,ALIGN-NYC,"ALIGN Inc.,US"
 46656,MEETME-1,"MeetMe Inc.,US"
-46657,KPS-HORIZON-NET-2,"KNIGHT POINT SYSTEMS LLC,US"
+46657,KPS-HORIZON-NET-2,"Peraton Services & Solutions Inc.,US"
 46658,TRANSMON119,"Transmontaigne Product Services Inc.,US"
 46659,PRIMET-INET-COLO-AS,"Prime Therapeutics LLC,US"
 46660,WINSONIC,"WinSonic Digital Cable Systems Network Ltd.,US"
@@ -41685,7 +41685,7 @@ asn,handle,"description,country-code"
 46991,SWEDISH-MEDICAL-CENTER-SHS,"SWEDISH MEDICAL CENTER,US"
 46992,COREWEAVE-CUSTOMER,"CoreWeave Inc,US"
 46993,SABA-CAPITAL-MANAGEMENT,"Saba Capital Management L.P.,US"
-46994,TELAX09,"Telax Hosted Call Centre,US"
+46994,TELAX09,"Intermedia.net Inc.,US"
 46995,JUMP-WIRELESS,"Jump Wireless LLC,US"
 46996,NYCHHC,"New York City Health & Hospitals Corporation,US"
 46997,NATOLAB,"Black Mesa Corporation,US"
@@ -43658,7 +43658,7 @@ asn,handle,"description,country-code"
 49170,MKSBALASHIHI-AS,"MTS PJSC,RU"
 49171,HYPERMEDIA-AS,"Hypermedia SRL,RO"
 49172,SVENSKASPEL,"AB Svenska Spel,SE"
-49173,ASN-TELECABLE,"Telecable Almonte S.L.,ES"
+49173,ASN-TELECABLE,"Olivenet Network S.L.,ES"
 49174,PLANETCLOUD,"PlanetCloud SA,CH"
 49175,GEDIK,"Gedik Yatirim Menkul Degerler A.S.,TR"
 49176,ELEMENTAL,"Elemental.tv OOD,BG"
@@ -44077,7 +44077,7 @@ asn,handle,"description,country-code"
 49628,SKYTEL-AS,"LLC Skytel,GE"
 49630,TN-HOSTING,"TN HOSTING ApS,DK"
 49632,DATATELEKOM,"Datatelekom Bilgisayar Internet Bilisim Yazilim ve Telekomunikasyon Hizmetleri San ve Dis Tic Ltd Sti,TR"
-49633,MGK-AS,"MGK Fiber Sp. z o.o.,PL"
+49633,MGK-AS,"MGK PRO SPOLKA Z OGRANICZONA ODPOWIEDZIALNOSCIA,PL"
 49634,LV-PITER-IX-LATVIA,"SIA Piter-IX,LV"
 49635,CLOUDING,"CLOUDI NEXTGEN SL,ES"
 49636,LUZ,"Ljubljanski urbanisticni zavod d.d.,SI"
@@ -48751,7 +48751,7 @@ asn,handle,"description,country-code"
 54732,DOW-NETWORKS,"Dow Networks,US"
 54733,GETDATACOM,"Datacom LLC,US"
 54734,PARK-UNIVERSITY,"Park University,US"
-54735,TTGSI,"Peraton Labs Inc.,US"
+54735,TTGSI,"Peraton Services & Solutions Inc.,US"
 54736,SUREID-INC,"Fortior Solutions,US"
 54737,LINDTUS,"Lindt & Sprungli (USA) Inc.,US"
 54738,IMAXCO,"Imax Corporation,CA"
@@ -48977,7 +48977,7 @@ asn,handle,"description,country-code"
 54962,MITCHELL-INTERNATIONAL,"Mitchell International Inc.,US"
 54963,LUMENET,"Lume Technologies Inc.,US"
 54964,PBC-CORPASN,"Premier Business Centers,US"
-54965,NYU-POLY,"Polytechnic Institute of NYU,US"
+54965,NYU-POLY,"New York University,US"
 54966,HALBERT-HARGROVE,"Halbert Hargrove Global Advisors LLC,US"
 54967,ACORDA-ARDSLEY,"Acorda Therapeutics Inc.,US"
 54968,VOM-NOC,"Data Pro of Sonoma and Vom.com,US"
@@ -50833,7 +50833,7 @@ asn,handle,"description,country-code"
 57070,ITCOM-SHKODER,"ITCOM Shpk,AL"
 57071,AGRII-AS,"AGRII ROMANIA SRL,RO"
 57073,WILDBERRIES-AS,"LLC Wildberries,RU"
-57074,WAYTEL-FIBRA-SL,"Waytel Fibra SL,ES"
+57074,WAYTEL-FIBRA-SL,"Olivenet Network S.L.,ES"
 57075,NETGAZER,"Slashme BV,NL"
 57076,II-NET-AS,"Maximum-Net LLC,UA"
 57077,AB-NET,"AB-NET s.r.o.,CZ"
@@ -51175,7 +51175,7 @@ asn,handle,"description,country-code"
 57456,INTEK-MYTISCHI-AS,"Intek-Mytischi LLC,RU"
 57457,ASAN-AS,"Asan Pardakht Persian Co. LTD,IR"
 57458,GAMA,"Global Arabian For Modern Applications LTD.,SA"
-57460,ASLINKNET,"PE Scherban Evgeniy Aleksandrovich,UA"
+57460,ASLINKNET,"Scherban Evgeniy Aleksandrovich,RU"
 57461,ERTEBATATDOORBORD,"Poshtkar Rayaneh Kharg Company PJS,IR"
 57463,NETIX,"NetIX Communications JSC,BG"
 57464,ADI-COM-SOFT-AS,"ADI COM SOFT SRL,RO"
@@ -55254,7 +55254,7 @@ asn,handle,"description,country-code"
 62115,EXIMBANK-AS,"State Specialized Russian Export-Import Bank (Joint-Stock Company),RU"
 62116,BENDERS,"Benders Sverige AB,SE"
 62119,ROOT-FR,"Root SAS,FR"
-62120,PRO-PING-ASN02,"PRO-PING d.o.o.,HR"
+62120,PRO-PING-ASN02,"Hrvatski Telekom d.d.,HR"
 62121,EBZEN,"Christian Ebsen ApS,DK"
 62122,RENLIFE-AS,"Renaissance Life Insurance Company Limited,RU"
 62123,RT-AS,"Rapid Telecommunications W.L.L.,BH"
@@ -55292,7 +55292,7 @@ asn,handle,"description,country-code"
 62158,SUMERVARLIK,"SUMER VARLIK YONETIM A.S.,TR"
 62159,ASHAPPY,"Happy Technik s.r.o.,CZ"
 62160,GM-AS,"WEB3 Leaders INC,CA"
-62161,PRO-PING,"PRO-PING d.o.o.,HR"
+62161,PRO-PING,"Hrvatski Telekom d.d.,HR"
 62162,GES-AS,"GES Services SRL,RO"
 62163,IPRIVER-AS,"IP River Limited,GB"
 62164,HEYMMAN-2,"Heymman Servers Corporation,CA"
@@ -81390,6 +81390,12 @@ asn,handle,"description,country-code"
 155215,IDNIC-CTELNET-ID,"PT Cipta Telekomunikasi Mandiri,ID"
 155216,IDNIC-OASE-ID,"PT Oase Network Global,ID"
 155217,MINDSBLOWHOST-AS-AP,"Mindsblow Host,BD"
+155218,DSC-AS-AP,"Dracarys Systems Corporation,PH"
+155219,ALIF1-AS-AP,"ALIF TECHNOLOGIES,BD"
+155220,CL-AS-AP,"CLOUD99 (SMC-PRIVATE) LIMITED,PK"
+155221,INDUSBROADBAND-AS-AP,"Indus Broadband,PK"
+155222,VPSWIRE-AS-AP,"VPSWire,BD"
+155223,ISMARTSERVICE-AS-AP,"I.Smart Service And Trading Private Limited,NP"
 196608,INTERNIC2,"INTERNET AG Global Network,DE"
 196609,PCS,"PCS Professional Communication Systems GmbH,DE"
 196610,DECIX-ACADEMY,"DE-CIX Management GmbH,DE"
@@ -83038,7 +83044,7 @@ asn,handle,"description,country-code"
 198448,BULWARKGG,"BULWARKGG (PTY) LTD,ZA"
 198449,URALAIRLINES,"OJSC Airline company 'Ural Airlines',RU"
 198450,APTIC-AS,"Aptic Aktiebolag,SE"
-198451,TOPEX,"TOPEX SP.Z. O. O. SPOLKA KOMANDYTOWA,PL"
+198451,TOPEX,"GTX Poland Sp. z o.o. Sp. K.,PL"
 198452,KONFORM-AS,"Kontainer A/S,DK"
 198453,J0JU,"Joerg Jungermann,DE"
 198454,SISTEC-AS,"SISTEC TELECOM S.L.,ES"
@@ -83819,7 +83825,7 @@ asn,handle,"description,country-code"
 199233,MAIF-AS,"Mutuelle Assurance Instituteur France STE,FR"
 199234,KOMPUTEROWE-STUDIO-GRAFIKI,"Komputerowe Studio Grafiki Wojciech Lis,PL"
 199235,MIKROHALO-HU-AS,"Mikrohalo Zrt.,HU"
-199236,EMARSYS-AS,"EMARSYS eMarketing Systems GmbH,AT"
+199236,EMARSYS-AS,"SAP Oesterreich GmbH,AT"
 199237,EURORETI-SRL,"EuroReti S.r.l.,IT"
 199238,PIONET,"Piotr Wieladek trading as Pionet,PL"
 199239,ACCESSLB,"Khodor Kanso trading as Access Lebanon,LB"
@@ -87941,7 +87947,7 @@ asn,handle,"description,country-code"
 203371,TRANSINFORM-AS,"Trans inform LLC,RU"
 203372,GSACAPITAL-EU-AS,"GSA Capital Services Ltd,GB"
 203373,ELTEL-GROUP-AS,"Eltel Group Oy,FI"
-203374,KANADE,"Romuald Richard,FR"
+203374,RR,"Romuald Richard,FR"
 203375,MGNET-PL,"Michal Stanislaw Golberg tranding as - NET,PL"
 203376,MAILKIT,"Mailkit s.r.o.,CZ"
 203377,FIBERNET-TEKNOLOJI-LTD,"Mehmet Uzunca,TR"
@@ -89716,7 +89722,7 @@ asn,handle,"description,country-code"
 205153,MERCURY-MODA-AS,"Limited Liability Company Mercury Moda,RU"
 205154,INTERNETMANUFAKTUR,"Internetmanufaktur Karlsruhe UG (haftungsbeschraenkt),DE"
 205155,NCES,"Republican Unitary Enterprise National Centre of Electronic Services,BY"
-205156,GEFCO-CORP,"CEVA Logistics Europe SA,FR"
+205156,GEFCO-CORP,"CEVA France SASU,FR"
 205157,CIDNOC,"Daniel Cid,US"
 205158,SBRF-CAPITAL,"Sberbank Capital LLC,RU"
 205159,SAP-DC-DMM,"SAP SE,DE"
@@ -93895,7 +93901,7 @@ asn,handle,"description,country-code"
 209368,NOINET,"Noinet Societa Cooperativa,IT"
 209369,TCPRO,"The Cloud Provider s.r.o.,CZ"
 209370,TELCIANX,"TELCIA COMUNICACIONES S.L.,ES"
-209371,AS209371,"Enes Senturk trading as Online Sunucu,TR"
+209371,AS209371,"Disket Teknoloji Ltd. Sti.,TR"
 209372,WSTELECOM-CUSTOMERS,"WS Telecom Inc,US"
 209373,SWISSNET-AS,"SWISSNET LLC,US"
 209374,CBAR-AZ,"The Central Bank of the Republic of Azerbaijan,AZ"
@@ -98419,7 +98425,7 @@ asn,handle,"description,country-code"
 213936,VENSON-LTD,"VENSON LTD,CY"
 213937,GAGRATEL-AS,"Gagra Telecom LLC,RU"
 213938,SGN-BR,"Saint Gobain Group Digital & IT International SAS,FR"
-213939,SIT-TELECOM,"Steffen Schiffel GmbH,DE"
+213939,AS-SIT-TELECOM,"SIT Telecom GmbH,DE"
 213940,RADIOAGORA-AS,"Grupa Radiowa Agory Sp. z o.o.,PL"
 213941,NVHCLOUD,"NVHCloud SAS,FR"
 213942,CITYFIBER,"CITY FIBER SL,ES"
@@ -98566,7 +98572,7 @@ asn,handle,"description,country-code"
 214086,FORNET,"Hugo FORNET,FR"
 214087,EXOHOSTING-AS,"EXO TECHNOLOGIES spol. s r.o.,SK"
 214088,MAHALLAT-NETWORK,"Hessam Isaei trading as Mahallat Network,IR"
-214089,YOUTEL-AS,"YOUTEL NETWORK S.L.,ES"
+214089,YOUTEL-AS,"Olivenet Network S.L.,ES"
 214090,MILADGH,"Milad Ghorbani Chahardeh,IR"
 214091,NORDCOM,"LLC Nord.Com,RU"
 214092,ZACHARY-EZETTA,"Zachary Ezetta,US"
@@ -100905,6 +100911,26 @@ asn,handle,"description,country-code"
 216473,NET-HOST,"Bashinskii Vadim Ruslanovich,KZ"
 216474,AS-SERVERMANAGEMENTPANEL,"Moritz Mantel trading as Nerdscave,DE"
 216475,NKTELECOM,"NKtelecom INC,US"
+217720,KZ-SKIF-TRADE-AS,"Skif Trade LLP,KZ"
+217721,TRUEPATH-ICT-AS,"Keanu van der Bie trading as TruePath ICT,NL"
+217722,OLIVER-SCHLEGEL-AS,"Oliver Gabriel Schlegel,DE"
+217723,FYX,"Viktor Ekmark,SE"
+217724,ALEX-FERRIROLI,"Alexander Ferriroli,GB"
+217725,NIORAM-NET,"Nico Rameder,AT"
+217726,SANTROPOV-AS,"Serhii Antropov,UA"
+217727,AS-2SHTL,"2SHTL LLC,RU"
+217728,CF-AS,"Changxu Fang,CN"
+217729,NMZ-AS,"NEMEZIDAHOST LTD,GB"
+217730,BASISDESIGN,"Basis Design Pty Ltd,AU"
+217731,UNIPOL-AS,"UNIPOL ASSICURAZIONI S.p.A.,IT"
+217732,SML-AS,"SILVER MERIDIAN LTD,GB"
+217733,MEISTERRADOS-AS,"Daniel Janis Peter Wagner,AT"
+217734,CATER-AS,"Sam Cater,GB"
+217735,ARLEDALNET,"Simon Arledal,SE"
+217736,IT-ON-DEMAND,"MAGNUS LUND JENSEN,DK"
+217737,ONETTR,"ONET INTERNET LIMITED SIRKETI,TR"
+217738,FOGHEAD,"Douglas Junkins trading as Foghead Innovations,CA"
+217739,YUDUODUO,"Lingang Yu,CN"
 217740,JEMARS-AS,"JEMARS BILISIM VE TEKNOLOJI COZUMLERI TICARET LIMITED SIRKETI,TR"
 217741,ZYNTRIVA-CLOUD-LIMITED,"ZYNTRIVA CLOUD LIMITED,GB"
 217742,BCNNET-CORE,"BCN NET TELEKOMINIKASYON HIZMETLERI SANAYI VE TICARET LIMITED SIRKETI,TR"
@@ -101373,7 +101399,7 @@ asn,handle,"description,country-code"
 218205,ZT-IX,"NET-CITY 2020 LLC,UA"
 218206,HEADQUARTER-INTERNET,"BDO AG Wirtschaftspruefungsgesellschaft,DE"
 218207,FREEDOM-PROCESSING,"TOO Freedom Cloud,KZ"
-218208,VOIDNETWORKS,"Tom Jaeger,DE"
+218208,VOIDNETWORKS-COMMUNITY,"Tom Jaeger,DE"
 218209,PLATOMASTERTECHNOLOGYLIMITED,"Plato Master Technology Limited,HK"
 218210,MPL-NET,"Matthias Plassmann,DE"
 218211,HEKKELMAN-AS,"Nouche Hekkelman,NL"
@@ -101876,7 +101902,7 @@ asn,handle,"description,country-code"
 218708,DORO-AS,"Microcredit Deposit Organization Doro Moliy LLC,TJ"
 218709,EDISON,"Edison S.A.L.,LB"
 218710,EDGEFLOW,"EdgeFlow Technology Limited,HK"
-218711,TYNTECGMBH,"tyntec GmbH,DE"
+218711,TYNTECGMBH,"infrado GmbH,DE"
 218712,MLL-AS,"Marketing Laboratory LLC,RU"
 218713,NETCENSUS-AS,"NETCENSUS LTD,GB"
 218714,AS25369,"HOSTNEXTRA TECHNOLOGIES PRIVATE LIMITED,IN"
@@ -109764,7 +109790,7 @@ asn,handle,"description,country-code"
 270256,VILDONET-TELECOM,"VILDONET TELECOM,BR"
 270257,NETFSA-BANDA-LARGA,"NETFSA BANDA LARGA,BR"
 270258,ANDRE-LUGLIO-SANTOS,"ANDRE LUGLIO DOS SANTOS ME,BR"
-270259,E-MAIER-CAMPOS-ULTRANET,"E MAIER CAMPOS ULTRANET LTDA,BR"
+270259,E-MAIER-CAMPOS-ULTRANET,"ULTRAMAIER LTDA,BR"
 270260,MMP-PROVEDOR-ACESSO,"M.M.P. PROVEDOR DE ACESSO A INTERNET LTDA,BR"
 270261,ENTER-BRASIL-SERVICOS,"ENTER BRASIL SERVICOS DE INTERNET LTDA,BR"
 270262,BADYNET-TELECOM,"BADYNET TELECOM LTDA,BR"
@@ -109886,7 +109912,7 @@ asn,handle,"description,country-code"
 270391,RAIZNET-TELECOM,"Raiznet Telecom Ltda,BR"
 270392,APX-NET-PROVEDOR-INTERNET,"Apx Net Provedor de Internet Ltda,BR"
 270393,IPT-TELECOM,"IPT TELECOM,BR"
-270394,AMAURI-FARIAS-SOUZA,"AMAURI FARIAS SOUSA ME,BR"
+270394,AMAURI-FARIAS-SOUZA,"VISION NET SERVICOS E TELECOMUNICACOES LTDA,BR"
 270395,STAR-NET-TELECOMUNICACOES,"STAR NET TELECOMUNICACOES LTDA,BR"
 270396,VELOXNETT-SERVICOS-COMUNICACAO,"VeloxNett serviços de comunicação multimídia,BR"
 270397,CELNEET-TELECOM,"CELNEET TELECOM,BR"
@@ -114302,7 +114328,7 @@ asn,handle,"description,country-code"
 275302,WESLEY-BARBOSA-RODRIGUES,"WESLEY BARBOSA RODRIGUES,BR"
 275303,RVT-SERVICOS-TELECOMUNICACOES,"RVT SERVICOS DE TELECOMUNICACOES LTDA,BR"
 275304,DAVI-MARTINS-GOMES,"Davi Martins Gomes,BR"
-275305,UMBUTECH-INFORMATICA-SERVICOS,"Umbutech Informática e Serviços LTDA,BR"
+275305,UMBUTECH-INFORMATICA-SERVICOS,"LTI FIBRA INTERNET E SERVIÇOS LTDA,BR"
 275306,BEL-CORPORATION,"BEL CORPORATION LTDA,BR"
 275307,SMN-SERVICOS-INTERNET,"SMN SERVICOS DE INTERNET LTDA,BR"
 275308,83TELECOM-SERVICOS,"83TELECOM SERVICOS LTDA,BR"
@@ -114356,6 +114382,7 @@ asn,handle,"description,country-code"
 275356,NOVATEC-TELECOMUNICACOES,"NOVATEC TELECOMUNICACOES LTDA.,BR"
 275357,JAD-MAGRO-TELECOMUNICACOES,"J.A.D Magro Telecomunicações,BR"
 275358,RAIONET-TELECOM,"RAIONET TELECOM,BR"
+275359,TOOQ-TECHNOLOGY,"TOOQ TECHNOLOGY S/A,BR"
 275549,JUAN-CARLOS-CARDENAS-CEBALLOS,"JUAN CARLOS CARDENAS CEBALLOS,MX"
 275550,CABLENET-SAN-LUIS-POTOSI,"CABLENET DE SAN LUIS POTOSI,MX"
 275552,JOSE-NEZAHUALCOYOTL-CASTANEDA,"JOSE NEZAHUALCOYOTL CASTAÑEDA MORAN,MX"
@@ -114366,6 +114393,7 @@ asn,handle,"description,country-code"
 275557,JESUS-MANUEL-AGUILAR-PERALTA,"Jesus Manuel Aguilar Peralta,MX"
 275558,ITZURISOFT-LA-MIXTECA,"ITZURISOFT DE LA MIXTECA,MX"
 275559,TELECOMUNICACIONES-SERVICIOS-INTEGRALES,"Telecomunicaciones y Servicios Integrales del Valle de Teotihuacán,MX"
+275560,EDUARDO-ZABDIEL-ALTAMIRANO,"EDUARDO ZABDIEL ALTAMIRANO JAUREGUI,MX"
 275561,VALERIA-ITZEL-SUAREZ-GALLEGOS,"VALERIA ITZEL SUAREZ GALLEGOS,MX"
 275562,JOSE-ROBERTO-GUZMAN-ORTEGA,"JOSE ROBERTO GUZMAN ORTEGA,MX"
 275563,ARCII-MEXICO,"ARCII MEXICO S.A. DE C.V.,MX"
@@ -116198,7 +116226,7 @@ asn,handle,"description,country-code"
 329427,ELECTRICITY-SUPPLY-CORPORATION-OF-MALAWI,"Electricity Supply Corporation of Malawi Ltd,MW"
 329428,AGET,"Agence des Technologies de lnformation et de la Communication (AGETIC),ML"
 329429,DSCP1,"Data Sciences Corporation Pty Ltd,ZA"
-329430,GVA-RDC,"GVA RDC,CD"
+329430,GVA-RDC,"CANAL PLUS TELECOM RDC,CD"
 329431,REDSEA-SAHARA-TRAVEL,"Redsea Sahara Travel,EG"
 329432,PORT-AUTONOME-DE-KRIBI,"PORT AUTONOME DE KRIBI,CM"
 329433,DEVELOP-NET-PTY-LTD,"Develop Net (PTY) LTD,ZA"
@@ -117758,7 +117786,7 @@ asn,handle,"description,country-code"
 394343,TWS-ASN,"Total Warranty Services Inc.,US"
 394344,NETACTUATE,"NetActuate Inc,US"
 394345,WSU-SEA-AS,"Washington State University,US"
-394346,KPS-HORIZON-NET-1,"KNIGHT POINT SYSTEMS LLC,US"
+394346,KPS-HORIZON-NET-1,"Peraton Services & Solutions Inc.,US"
 394347,SG-ASN,"Supreme Group LP,CA"
 394348,ARA-MOLINE,"American Rental Association,US"
 394349,VINYLINTERACTIVE,"Vinyl Interactive LLC,US"
@@ -118957,7 +118985,7 @@ asn,handle,"description,country-code"
 395551,CARHA-ASN,"CARHARTT Inc.,US"
 395552,HC-ASN,"The HC Companies Inc.,US"
 395553,CCI,"Crain Communications Inc.,US"
-395554,BOLD-PROJECT-OPEN,"Boldyn Networks Higher Ed LLC,US"
+395554,BOLD-UTSA-1,"Boldyn Networks Higher Ed LLC,US"
 395555,ELEVATE,"ELEVATE,US"
 395556,TRI-CORP,"Trident Seafoods Corporation,US"
 395557,LIBERTY-MOBILE-PUERTO-RICO-INC,"Liberty Mobile Puerto Rico Inc.,PR"
@@ -119638,7 +119666,7 @@ asn,handle,"description,country-code"
 396240,ASNAHRVHHQ,"CHS,US"
 396241,CSS-ARIN-1,"Unison Software Inc,US"
 396242,ECOM,"Tiffany and Company,US"
-396243,CONV-8,"Convergence Communications,US"
+396243,CONV-8,"CS Communications,US"
 396244,SINGLEWIRESOFTWARENET1,"Singlewire Software LLC,US"
 396245,KIRBYCORP,"KIRBY CORPORATION,US"
 396246,WF-MAIN-ASN,"WHITEFIBER HPC INC.,US"
@@ -120460,7 +120488,7 @@ asn,handle,"description,country-code"
 397066,NYU-HSRN-01,"New York University,US"
 397067,VFOREGONLLC,"VFOregon LLC,US"
 397068,CAROLINACONNECT-01,"CarolinaConnect Cooperative,US"
-397069,PERSPECTA-01,"Peraton Labs Inc.,US"
+397069,PERSPECTA-01,"Peraton Services & Solutions Inc.,US"
 397070,CITY-OF-KAMLOOPS,"City of Kamloops,CA"
 397071,AWEB-LLC-ASN,"AWEB LLC,US"
 397072,INNET-CONNECTION,"InNet Connections,PR"
@@ -125333,7 +125361,7 @@ asn,handle,"description,country-code"
 401981,ROSSHOSTING-LLC,"RossHosting LLC,US"
 401982,DEVELOP-SMART-AS,"Develop Smart Inc.,CA"
 401983,BINGHAM-MEMORIAL-HOSPITAL,"Bingham Memorial Hospital,US"
-401984,TOMORIN,"Tomorin Network LLC,US"
+401984,CUST-OPTUS-4CC,"Tomorin Network LLC,US"
 401985,AS-FDML-1,"Family Dollar,US"
 401986,COHERENTLY,"Coherently Inc,US"
 401987,SAMARITAN-HEALTHCARE-ASN,"Samaritan Healthcare,US"
@@ -126706,3 +126734,18 @@ asn,handle,"description,country-code"
 403355,STUDENTNEST,"studentnest foundation,US"
 403356,ORTHO-ASN-01,"ORTHOINDY,US"
 403357,CITY-OF-LA-PORTE,"City of La Porte,US"
+403358,REDBARON,"redbaron enterprises,US"
+403359,TX-KNOX-01,"TA2T Investments Inc.,US"
+403360,ULTRABAND,"UltraBand,CA"
+403361,DOTMOOSE,"DOTMOOSE,CA"
+403362,KERNEL-TECHNOLOGIES,"Kernel Technologies Inc.,US"
+403363,POMELOHOST,"PomeloHost,US"
+403364,NOVA-CLOUD,"Nova Cloud,CA"
+403365,LARCHAI,"ReliableInfra LLC,US"
+403366,NTI-AEP-CM,"Network Technologies International Inc.,US"
+403367,LNB-PRIMARY,"The Lyons National Bank,US"
+403368,SHCC-VALASN-01,"Shield-California Health Care Center Inc.,US"
+403369,NEURALFLEX-AS,"NeuralFlex Inc.,US"
+403370,LIBRE-SOLUTIONS,"Libre Solutions LLC,US"
+403371,FOLSON,"DEVEX ATLAS LLC,US"
+403372,ENTBOX-AI-NET,"EntBox Ai Inc.,US"
