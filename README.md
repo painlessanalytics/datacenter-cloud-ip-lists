@@ -76,6 +76,7 @@ Source provider lists do not have an `all` or `other` variation as they are spec
 
 Currently supported source providers include:
 
+- [anthropic.txt](lists/source/aggregated/anthropic.txt) (Anthropic / Claude)
 - [aws.txt](lists/source/aggregated/aws.txt) (Amazon Web Services)
 - [azure.txt](lists/source/aggregated/azure.txt) (Microsoft Azure)
 - [cloudflare.txt](lists/source/aggregated/cloudflare.txt) (Cloudflare)
