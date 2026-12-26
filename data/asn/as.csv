@@ -3183,7 +3183,7 @@ asn,handle,"description,country-code"
 3396,EGG,"T G & A,US"
 3397,DAVINCI,"Xplore Inc.,CA"
 3398,SAND-NET,"Sun Users Group Metro San Diego Network Coop,US"
-3399,OBE-NET,"Obenet AB,SE"
+3399,OBENET,"Obenet AB,SE"
 3400,POWERDOG,"Powerdog Industries,US"
 3401,SEATTLE,"City of Seattle Dept. of Admin. Services,US"
 3402,BR,"Butterfly Research,KY"
@@ -37914,7 +37914,7 @@ asn,handle,"description,country-code"
 42672,SPEDIMEX,"SPEDIMEX Sp. z o.o.o,PL"
 42673,SKYWARE-AS,"Skyware Sp. z o.o.,PL"
 42674,BANKSOYUZ-AS,"JSC Bank Ingo,RU"
-42675,OBEHOSTING,"Obenet AB,SE"
+42675,OBENET-DATACENTER,"Obenet AB,SE"
 42676,SMARTKOM,"Joint Stock Company Smartkom,RU"
 42677,MARATHONBET,"Marathon Bookmaker Company Ltd,RU"
 42679,IPT-AS,"IPT d.o.o.,HR"
@@ -101766,7 +101766,7 @@ asn,handle,"description,country-code"
 218534,EIDETIC,"Eidetic SAS,FR"
 218535,X99-S-A,"X99 SOLUCOES ONLINE LTDA,BR"
 218536,NELIA,"NELIA SAS,FR"
-218537,CIPHER,"Cipher Digital Solutions S.R.L.,MD"
+218537,CIFRA-HOST,"Cipher Digital Solutions S.R.L.,MD"
 218538,ARGSMENT-AS,"ARGSMENT LIMITED,GB"
 218539,LFAIT-AS,"Lebanese For Advanced Information Technologies (LFAIT) SARL,LB"
 218540,IKTSOLUTIONS-AS,"IKT Solutions UG (haftungsbeschraenkt),DE"
